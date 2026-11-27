@@ -55,4 +55,3 @@ def solution_count_triangles(A):
 
     return count
 
-print()
